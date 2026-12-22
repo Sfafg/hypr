@@ -16,7 +16,7 @@ hl.config({
 		layout = "dwindle",
 		no_focus_fallback = true,
 
-		border_size = 1,
+		border_size = 0, --1,
 		extend_border_grab_area = 100,
 		col = {
 			active_border = {
@@ -31,7 +31,7 @@ hl.config({
 	},
 
 	decoration = {
-		rounding = 15,
+		rounding = 0, -- 15,
 		rounding_power = 2,
 
 		active_opacity = 1.0,
@@ -42,9 +42,10 @@ hl.config({
 
 		shadow = {
 			enabled = true,
-			range = 30,
+			range = 40,
 			render_power = 4,
-			color = 0x7F000000,
+			-- color = 0x7F000000,
+			color = 0xFF000000,
 		},
 
 		blur = {
